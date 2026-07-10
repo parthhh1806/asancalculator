@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <div class="display">
+                <div class="previous-operand"></div>
+                <div class="current-operand">0</div>
+            </div>
+            
+            <div class="button-grid">
+                <!-- Row 1: Memory & Functions -->
+                <button class="btn function-btn" data-action="memory-clear" title="Clear Memory">MC</button>
+                <button class="btn function-btn" data-action="memory-recall" title="Recall Memory">MR</button>
+                <button class="btn function-btn" data-action="memory-add" title="Add to Memory">M+</button>
+                <button class="btn function-btn" data-action="memory-subtract" title="Subtract from Memory">M-</button>
+                <button class="btn function-btn" data-action="clear">AC</button>
+                <button class="btn function-btn" data-action="delete">DEL</button>
+                
+                <!-- Row 2: Scientific Functions -->
+                <button class="btn function-btn" data-action="square" title="Square">x²</button>
+                <button class="btn function-btn" data-action="sqrt" title="Square Root">√</button>
+                <button class="btn function-btn" data-action="reciprocal" title="1/x">1/x</button>
+                <button class="btn function-btn" data-action="percent">%</button>
+                <button class="btn operator" data-operator="÷">÷</button>
+                <button class="btn operator" data-operator="×">×</button>
+                
+                <!-- Row 3 -->
+                <button class="btn number" data-number="7">7</button>
+                <button class="btn number" data-number="8">8</button>
+                <button class="btn number" data-number="9">9</button>
+                <button class="btn function-btn" data-action="pi" title="Pi">π</button>
+                <button class="btn function-btn" data-action="factorial" title="Factorial">n!</button>
+                <button class="btn operator" data-operator="-">−</button>
+                
+                <!-- Row 4 -->
+                <button class="btn number" data-number="4">4</button>
+                <button class="btn number" data-number="5">5</button>
+                <button class="btn number" data-number="6">6</button>
+                <button class="btn function-btn" data-action="sin" title="Sine">sin</button>
+                <button class="btn function-btn" data-action="cos" title="Cosine">cos</button>
+                <button class="btn operator" data-operator="+">+</button>
+                
+                <!-- Row 5 -->
+                <button class="btn number" data-number="1">1</button>
+                <button class="btn number" data-number="2">2</button>
+                <button class="btn number" data-number="3">3</button>
+                <button class="btn function-btn" data-action="tan" title="Tangent">tan</button>
+                <button class="btn function-btn" data-action="log" title="Logarithm">log</button>
+                <button class="btn operator" data-operator="^">^</button>
+                
+                <!-- Row 6 -->
+                <button class="btn number zero" data-number="0">0</button>
+                <button class="btn number" data-number=".">.</button>
+                <button class="btn function-btn" data-action="negate">+/−</button>
+                <button class="btn function-btn" data-action="random" title="Random Number">Rand</button>
+                <button class="btn equals" data-action="equals">=</button>
+            </div>
+
+            <div class="history-toggle">
+                <button id="history-btn" class="history-button">📋 History</button>
+                <button id="theme-btn" class="theme-button">🌙 Dark</button>
+            </div>
+        </div>
+
+        <!-- History Panel -->
+        <div class="history-panel" id="history-panel">
+            <div class="history-header">
+                <h3>Calculation History</h3>
+                <button id="clear-history-btn" class="clear-history">Clear</button>
+            </div>
+            <div class="history-list" id="history-list"></div>
+        </div>
+    </div>
+
+    <!-- Hidden Easter Egg Indicator -->
+    <div class="easter-egg-indicator" id="easter-egg-indicator"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
